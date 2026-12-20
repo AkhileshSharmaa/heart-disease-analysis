@@ -1,11 +1,41 @@
 # Heart Disease Analysis
 
-A Python project focused on exploratory data analysis (EDA), data cleaning, categorical encoding, and feature scaling using a heart disease dataset.
+This project focuses on exploring and preprocessing a heart disease dataset using Python. It covers statistical analysis, data cleaning, visualization, and feature transformation to prepare the dataset for further analysis and machine learning workflows.
 
-## Project contents
+The analysis examines different patient attributes and their relationship with the `HeartDisease` target variable, using statistical summaries and visualizations to identify patterns in the data.
+
+## Key Operations
+
+- **Data Inspection:** Examined dataset dimensions, column names, data types, descriptive statistics, duplicate records, and missing values.
+- **Data Distribution:** Analyzed the distribution of heart disease cases and numerical features such as Age, RestingBP, Cholesterol, and MaxHR.
+- **Data Cleaning:** Identified zero values in Cholesterol and RestingBP and replaced them with the mean calculated from their non-zero values.
+- **Exploratory Data Analysis:** Used count plots, box plots, violin plots, and correlation heatmaps to examine relationships between patient attributes and heart disease.
+- **Categorical Encoding:** Applied One-Hot Encoding using Pandas `get_dummies()` to convert categorical variables into numerical features.
+- **Feature Scaling:** Used Scikit-learn's `StandardScaler` to standardize numerical features, including Age, RestingBP, Cholesterol, MaxHR, and Oldpeak.
+
+## Technologies & Libraries
+
+- **Python** — data analysis and preprocessing.
+- **Pandas** — data manipulation, filtering, and cleaning.
+- **NumPy** — numerical operations.
+- **Matplotlib** — data visualization.
+- **Seaborn** — statistical visualization.
+- **Scikit-learn** — categorical preprocessing and feature scaling.
+
+## Dataset Information
+
+- **Dataset:** `heart.csv`
+- **Records:** 918
+- **Columns:** 12
+- **Target Variable:** `HeartDisease`
+
+The target variable represents the heart disease classification in the dataset.
+
+## Project Structure
 
 ```text
 heart-disease-analysis/
+│
 ├── Heart.ipynb
 ├── heart.csv
 ├── README.md
@@ -13,53 +43,47 @@ heart-disease-analysis/
 └── .gitignore
 ```
 
-## Dataset
+## Getting Started
 
-- File: `heart.csv`
-- Shape: 918 rows × 12 columns
-- Target column: `HeartDisease`
-- The notebook reads the dataset using the relative path `pd.read_csv("heart.csv")`.
-
-## Work covered
-
-- Inspected the dataset structure, summary statistics, duplicates, and missing values.
-- Visualized the target distribution and distributions of selected numerical features.
-- Replaced zero values in `Cholesterol` and `RestingBP` with the mean of their respective non-zero values.
-- Explored relationships between patient attributes and `HeartDisease` using count plots, box plots, violin plots, and a correlation heatmap.
-- Applied one-hot encoding with `pandas.get_dummies()`.
-- Standardized numerical features using scikit-learn's `StandardScaler`.
-
-## Requirements
+### Requirements
 
 - Python 3.9+
-- pandas
-- numpy
-- matplotlib
-- seaborn
-- scikit-learn
 - Jupyter Notebook
 
-Install dependencies:
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project directory:
+
+```bash
+cd Heart-Disease-Analysis
+```
+
+Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the project
+### Run the Notebook
 
-1. Download or clone this repository.
-2. Open a terminal in the project directory.
-3. Install the dependencies.
-4. Launch Jupyter:
+Start Jupyter Notebook:
 
 ```bash
 jupyter notebook
 ```
 
-5. Open `Heart.ipynb` and run the cells from top to bottom.
+Open `Heart.ipynb` and execute the cells from top to bottom.
 
-**Important:** Keep `Heart.ipynb` and `heart.csv` in the same directory. The notebook uses a relative file path, so moving the CSV elsewhere will cause a `FileNotFoundError` unless you update the path in the notebook.
+**Note:** Keep `Heart.ipynb` and `heart.csv` in the same directory because the notebook uses a relative file path to load the dataset.
 
-## Scope note
+## Project Scope
 
-This repository contains EDA and preprocessing. The notebook does **not** currently train, evaluate, or compare a machine-learning classification model, so the project description should not claim model performance or prediction results.
+This project covers exploratory data analysis and data preprocessing. The resulting dataset includes encoded categorical variables and standardized numerical features, providing a prepared foundation for subsequent machine learning tasks.
+
+Model training and prediction are not included in the current implementation.
