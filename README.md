@@ -5,7 +5,7 @@ A Python project focused on exploratory data analysis (EDA), data cleaning, cate
 ## Project contents
 
 ```text
-Heart-Disease-Analysis/
+heart-disease-analysis/
 ├── Heart.ipynb
 ├── heart.csv
 ├── README.md
